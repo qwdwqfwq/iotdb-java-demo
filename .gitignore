@@ -1,0 +1,9 @@
+﻿# Maven编译输出
+target/
+# VSCode编辑器配置
+.vscode/
+# 系统文件
+.DS_Store
+# IDE缓存
+.idea/
+logs/
